@@ -1,25 +1,42 @@
 <div align="center">
 
-# 🎸 Vibe Coding Documentation System
+# Vibe Coding Starter Kit
 
-[![Documentation](https://img.shields.io/badge/docs-comprehensive-blue.svg)](.)
-[![AI-Optimized](https://img.shields.io/badge/AI-optimized-purple.svg)](.)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**A structured approach to AI-assisted software development**
+Markdown templates and worked examples for planning, building, and documenting software with an AI coding assistant.
 
-*Maximize the effectiveness of AI coding assistants by providing context, memory, and consistent patterns*
-
-[Why This Structure?](#-why-this-structure) •
-[Quick Start](#-quick-start-by-scenario) •
-[Directory Guide](#-directory-guide) •
-[Best Practices](#-best-practices) •
-[Examples](#-example-project) •
-[www.aiagentskit.com](https://www.aiagentskit.com)
+[Quick start](#quick-start) · [Blank templates](_templates/) · [Worked example](#-example-project) · [AI Agents Kit](https://www.aiagentskit.com)
 
 </div>
 
 ---
+
+## Quick Start
+
+### Start a new project
+
+1. Select [Use this template](https://github.com/aiagentskit/vibe-coding-starter-kit/generate) and create your repository.
+2. Use the blank [vision](_templates/00-context/vision_template.md) and [product requirements](_templates/01-product/prd_template.md) templates to replace the sample content in `00-context/vision.md` and `01-product/prd.md`.
+3. Plan a feature using the [feature templates](_templates/02-features/) and record significant decisions in `03-logs/decisions-log.md`.
+
+The filled-in files describe an example finance tracker. Replace or remove its sample content before asking your assistant to use the files as project context.
+
+### Adopt it in an existing project
+
+From the root of your project, copy the kit into a new `docs/ai-workflow/` directory. Choose an unused destination if that path already exists.
+
+```bash
+git clone https://github.com/aiagentskit/vibe-coding-starter-kit.git ../vibe-coding-starter-kit
+mkdir -p docs/ai-workflow
+cp -R ../vibe-coding-starter-kit/{00-context,01-product,02-features,03-logs,04-process,_templates,README.md,LICENSE} docs/ai-workflow/
+```
+
+Start by replacing the sample `docs/ai-workflow/00-context/system-state.md` with a short summary of your actual stack, architecture, and constraints. Point your coding assistant at that file and the current feature spec when you start a task.
+
+### See a finished example
+
+The expense-entry example shows one feature from [spec](02-features/expense-entry/feature-spec.md) to [technical design](02-features/expense-entry/tech-design.md), [development tasks](02-features/expense-entry/dev-tasks.md), and [test plan](02-features/expense-entry/test-plan.md).
 
 ## 📖 Table of Contents
 
@@ -901,10 +918,6 @@ docs/
 
 <div align="center">
 
-## 🎸 Happy Vibe Coding!
-
-**Built with ❤️ for AI-assisted development**
-
-📚 [Learn more at AIAgentsKit.com](https://www.aiagentskit.com) | [⬆ Back to Top](#-vibe-coding-documentation-system)
+📚 [Learn more at AIAgentsKit.com](https://www.aiagentskit.com) | [⬆ Back to Top](#vibe-coding-starter-kit)
 
 </div>
